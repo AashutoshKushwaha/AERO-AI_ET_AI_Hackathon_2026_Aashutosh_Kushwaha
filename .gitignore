@@ -1,0 +1,30 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# CatBoost training logs
+catboost_info/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Tooling / local agent config
+.claude/
+
+# Local dev artifacts (loose screenshots / organiser problem statement)
+/1.png
+/2.png
+/Screenshot*.png
+6a38ce305640d_ET_AI_Hackathon_2026_Problem_Statements.pdf
