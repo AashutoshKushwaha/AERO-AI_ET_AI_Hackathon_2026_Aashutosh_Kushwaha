@@ -96,7 +96,7 @@ flowchart TD
     D2 --> E3
 ```
 
-A rendered, annotated version lives in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+A rendered, annotated version lives in [`ARCHITECTURE.md`](ARCHITECTURE.md).
 
 ---
 
@@ -119,6 +119,7 @@ A rendered, annotated version lives in [`docs/ARCHITECTURE.md`](docs/ARCHITECTUR
 aero_ai_hackathon/
 ├── app.py                  # Streamlit application (UI + orchestration)
 ├── requirements.txt
+├── ARCHITECTURE.md         # architecture diagram + component notes
 ├── .streamlit/
 │   └── config.toml         # dark theme
 ├── src/
@@ -129,8 +130,8 @@ aero_ai_hackathon/
 │   ├── archive/            # 5 city AQI CSVs (2018-2024)
 │   └── weather_mobility.csv
 └── docs/
-    ├── ARCHITECTURE.md     # architecture diagram + component notes
-    └── DEMO_SCRIPT.md      # demo video narration + shot list
+    ├── AERO-AI_Deck.pptx   # pitch deck
+    └── build_deck.py       # deck generator
 ```
 
 ---
@@ -176,9 +177,9 @@ CSVs live in `data/archive/`. The ingestion layer discovers them recursively, so
 | Deliverable | Status |
 |---|---|
 | Working Prototype | ✅ `app.py` |
-| Architecture Diagram | ✅ [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) |
+| Architecture Diagram | ✅ [`ARCHITECTURE.md`](ARCHITECTURE.md) |
 | Presentation Deck | ✅ `docs/AERO-AI_Deck.pptx` |
-| Demo Video | ✅ Script & shot list in [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md) |
+| Demo Video | ✅ Recorded walkthrough (submitted with entry) |
 
 **Judging criteria** — Innovation 25% · Business Impact 25% · Technical Excellence 20% · Scalability 15% · User Experience 15%.
 
